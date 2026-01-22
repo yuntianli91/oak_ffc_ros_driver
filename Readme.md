@@ -1,5 +1,6 @@
-This is the updated version of OAK-FFC-4P ROS1 wrapper.
-This driver is designed for [OmniNxt](https://github.com/HKUST-Aerial-Robotics/OmniNxt)
+This repo contains driver of OAK_FFC serial cameras both for ROS1 and ROS2.
+
+This driver is inspired by [OmniNxt](https://github.com/HKUST-Aerial-Robotics/OmniNxt).
 
 
 ### How to use
